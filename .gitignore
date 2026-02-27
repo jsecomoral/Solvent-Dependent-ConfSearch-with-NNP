@@ -1,0 +1,15 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# ReSCoSS Temporary Images
+mol_2d.png
+temp_plot.png
+
+# Output Data (SDF and PDF)
+*.sdf
+*.pdf
+
+# Pixi environment
+.pixi/
+pixi.lock

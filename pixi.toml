@@ -1,0 +1,26 @@
+[workspace]
+name = "ConfSearch with NN re-weighting (2026)"
+version = "1.0.0"
+description = "Multi-engine ConfSearch Sampling Tool coupled to ANI-2x, AIMNet2 and MACE"
+authors = ["Jesus Seco"]
+channels = ["conda-forge", "pytorch"]
+platforms = ["osx-arm64"]
+
+[dependencies]
+python = ">=3.10"
+rdkit = ">=2023.09.5"
+pytorch = ">=2.0.0"
+numpy = ">=1.24.0"
+psutil = ">=5.9.0"
+tqdm = ">=4.65.0"
+scipy = "*"
+matplotlib-base = "*"
+seaborn = "*"
+fpdf2 = "*"  # Añadido para el reporte PDF
+
+[pypi-dependencies]
+torchani = ">=2.2"
+mace-torch = "*"
+
+[tasks]
+run-rescoss = "python app.py --model ani2x --solvent water"
