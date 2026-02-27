@@ -1,4 +1,4 @@
-# ReSCoSS Implementation (Optimized 2026)
+# Solvent-Dependent Conformation Search coupled to Neural Network Potentials for small molecules (2026)
 
 This repository provides an automated workflow for the **Solvent Dependent Conformational Search**. It utilizes modern Neural Network Potentials (NNP) to find molecular energy minima and evaluates solvent effects using implicit SASA models.
 
